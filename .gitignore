@@ -1,0 +1,35 @@
+# 🐍 Python virtual environment
+env/
+venv/
+.venv/
+
+# 📦 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# 📓 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+
+# 🖼 Plots & temporary outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# 💾 OS-specific
+.DS_Store
+Thumbs.db
+
+# 🛠 IDE / Editor configs
+.vscode/
+.idea/
+
+# 🚀 Jupyter & kernel metadata
+*.log
+*.tmp
+*.swp
